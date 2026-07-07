@@ -1,0 +1,155 @@
+:root {
+
+    --color-principal: #1e40af;
+    --color-secundario: #059669;
+    --color-peligro: #dc2626;
+    --color-fondo: #f1f5f9;
+    --color-texto: #0f172a;
+
+}
+
+*{
+    box-sizing: border-box;
+}
+
+body{
+
+    font-family: Verdana, sans-serif;
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    padding: 30px;
+
+}
+
+h1{
+
+    text-align: center;
+    margin-bottom: 40px;
+
+}
+
+h2{
+
+    margin-top: 30px;
+
+}
+
+button{
+
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-right: 10px;
+
+}
+
+.btn-registrar{
+
+    background-color: var(--color-principal);
+    color: white;
+
+}
+
+.btn-consultar{
+
+    background-color: var(--color-secundario);
+    color: white;
+
+}
+
+.btn-eliminar{
+
+    background-color: var(--color-peligro);
+    color: white;
+
+}
+
+button:hover{
+
+    opacity: 0.8;
+
+}
+
+input,
+select{
+
+    width: 320px;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+
+}
+
+input:focus,
+select:focus{
+
+    outline: 2px solid var(--color-principal);
+
+}
+
+.card{
+
+    background-color: white;
+    width: 400px;
+    padding: 20px;
+    margin-top: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+
+}
+
+.card:hover{
+
+    transform: translateY(-3px);
+    transition: 0.3s;
+
+}
+
+.alerta-disponible,
+.alerta-prestado,
+.alerta-mantenimiento{
+
+    padding: 6px 14px;
+    border-radius: 20px;
+    color: white;
+    margin-right: 10px;
+
+}
+
+.alerta-disponible{
+
+    background-color: #16a34a;
+
+}
+
+.alerta-prestado{
+
+    background-color: #f59e0b;
+
+}
+
+.alerta-mantenimiento{
+
+    background-color: #ef4444;
+
+}
+
+@media(max-width:768px){
+
+    button,
+    input,
+    select,
+    .card{
+
+        width:100%;
+
+    }
+
+    body{
+
+        padding:15px;
+
+    }
+
+}
